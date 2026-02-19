@@ -157,13 +157,14 @@ program
 
       // Send the transaction
       console.log("Sending confidential transfer...");
-      const tx = await token.confidentialTransfer(
+      const tx = await token["confidentialTransfer(address,bytes32,bytes)"](
         opts.to,
         handles[0],
         inputProof,
       );
 
-      console.log(`Tx: https://sepolia.etherscan.io/tx/${tx.hash}`);
+      const txUrl = `https://sepolia.etherscan.io/tx/${tx.hash}`;
+      console.log(`Tx: \x1b]8;;${txUrl}\x07${txUrl}\x1b]8;;\x07`);
       console.log("Waiting for confirmation...");
       const receipt = await tx.wait();
 
