@@ -2,14 +2,7 @@ import "dotenv/config";
 import { program } from "commander";
 import { ethers } from "ethers";
 import { createInstance, SepoliaConfig } from "@zama-fhe/relayer-sdk/node";
-
-const ERC7984_ABI = [
-  "function confidentialBalanceOf(address account) view returns (bytes32)",
-  "function confidentialTransfer(address to, bytes32 encryptedAmount, bytes inputProof) external",
-  "function name() view returns (string)",
-  "function symbol() view returns (string)",
-  "function decimals() view returns (uint8)",
-];
+import { abi as ERC7984_ABI } from "@openzeppelin/confidential-contracts/build/contracts/ERC7984.json";
 
 function getEnv() {
   const privateKey = process.env.PRIVATE_KEY;
