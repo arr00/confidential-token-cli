@@ -1,6 +1,6 @@
 # Confidential Token CLI
 
-CLI tool for interacting with [ERC-7984](https://ethereum-magicians.org/t/erc-7984-confidential-token-standard) confidential tokens on Sepolia. Fetch encrypted balances, decrypt them, and send confidential transfers using Zama's fhEVM.
+CLI tool for interacting with [ERC-7984](https://eips.ethereum.org/EIPS/eip-7984) confidential tokens on Sepolia. Fetch encrypted balances, decrypt them, and send confidential transfers using Zama's fhEVM.
 
 ## Setup
 
